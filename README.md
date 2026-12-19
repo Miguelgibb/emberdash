@@ -1,0 +1,29 @@
+# Emberdash
+
+You are the last ember. Everything else is ice.
+
+A fast, lightweight arcade game in a single HTML file. Hold to aim (time slows down), release to dash, and shatter everything on your line. Kills refund your charge, so keep killing to keep moving.
+
+## Play
+
+Open `index.html` in any modern browser. It works on desktop and on phones.
+
+- **Mouse:** hold to aim at the cursor, release to dash
+- **Keyboard:** Space to aim, Esc/P to pause, M to mute, N to toggle music
+- **Touch:** tap where you want to dash, or drag anywhere in the direction you want to go
+
+## What's in it
+
+- **Waves and upgrade cards:** clear a wave, then pick one of 3 cards (Arc Lightning, Afterburn, Splinters, Second Wind, Overkill and more). Builds stack within a run.
+- **The Glacier:** a boss every fifth wave. Dash through it again and again to crack it apart.
+- **Power-ups:** Overdrive (unlimited dashes), Shockwave (explosive dashes), Shield.
+- **Grazes and streaks:** skim past ice shots for bonus points, and chain kills for Rampage, Inferno, Godlike...
+- **Progression:**
+  - Earn sparks every run.
+  - Spend them in the **Forge** on permanent upgrades.
+  - Rank up to unlock new cards.
+  - Finish **daily missions** to keep a streak.
+  - Unlock skins and flame colours in the **Locker**.
+- **Sound:** procedural synth soundtrack that reacts to how intense the run is, plus synthesized sound effects. No audio files.
+
+Everything (graphics, music, sound) is generated in code: no assets, no build step, no dependencies. Progress is saved in your browser's local storage.
