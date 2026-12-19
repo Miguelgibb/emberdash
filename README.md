@@ -6,7 +6,9 @@ A fast, lightweight arcade game in a single HTML file. Hold to aim (time slows d
 
 ## Play
 
-Open `index.html` in any modern browser. It works on desktop and on phones.
+**Play online: https://miguelgibb.github.io/emberdash/**
+
+Or open `index.html` in any modern browser. It works on desktop and on phones.
 
 - **Mouse:** hold to aim at the cursor, release to dash
 - **Keyboard:** Space to aim, Esc/P to pause, M to mute, N to toggle music
