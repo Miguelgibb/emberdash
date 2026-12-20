@@ -8,8 +8,12 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>Emberdash</title>
 <meta name="claude:search" content="Emberdash is a fast arcade game: you play a glowing ember and slice through swarms of ice shards by dashing. Aim to slow time, release to dash, chain kills for streaks, clear waves and pick roguelite upgrade cards like Arc Lightning, Afterburn and Splinters, grab power-ups, and shatter the Glacier boss every fifth wave. Progression: spend sparks in the Forge on permanent upgrades, rank up to unlock new cards, finish daily missions to keep a streak, and unlock skins and flame colours in the locker. Dark molten mobile-game style menu with level, stats and settings tabs, a reactive synth soundtrack and neon particles, like a dash-based arena shooter or survival score attack.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="apple-mobile-web-app-title" content="Emberdash">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{color-scheme:dark;--bg:#120607;--ink:#fff4e6;--mute:rgba(255,244,230,.58);--line:rgba(255,140,90,.17);--ember:#ffb347;--hot:#ff5a36;--ice:#7fe9ff;--mint:#6dffc8;--panel:rgba(255,244,230,.045)}
 *{box-sizing:border-box;min-width:0}
@@ -1342,6 +1346,9 @@ function boot(d){
 window.claude?.hot?.snapshot(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
 }
+</script>
+<script>
+if('serviceWorker' in navigator&&isSecureContext)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body>
 </html>

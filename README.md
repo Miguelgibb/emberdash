@@ -14,6 +14,15 @@ Or open `index.html` in any modern browser. It works on desktop and on phones.
 - **Keyboard:** Space to aim, Esc/P to pause, M to mute, N to toggle music
 - **Touch:** tap where you want to dash, or drag anywhere in the direction you want to go
 
+## Install it on your phone
+
+Emberdash is an installable web app: no app store needed. Once installed it gets its own home-screen icon, opens full-screen and works offline.
+
+- **iPhone / iPad (Safari):** open the play link, tap **Share**, then **Add to Home Screen**.
+- **Android (Chrome):** open the play link, tap **⋮**, then **Install app** (or **Add to Home screen**).
+
+Progress is stored on the phone itself, so the installed app starts with its own save.
+
 ## What's in it
 
 - **Waves and upgrade cards:** clear a wave, then pick one of 3 cards (Arc Lightning, Afterburn, Splinters, Second Wind, Overkill and more). Builds stack within a run.
