@@ -1,5 +1,5 @@
 // Emberdash offline cache. Bump VERSION whenever index.html changes so phones pick up the update.
-const VERSION = 'emberdash-v1';
+const VERSION = 'emberdash-v2';
 const FILES = [
   './', './index.html', './manifest.webmanifest', './fonts/fonts.css',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png',

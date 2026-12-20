@@ -26,7 +26,13 @@ Progress is stored on the phone itself, so the installed app starts with its own
 ## What's in it
 
 - **Waves and upgrade cards:** clear a wave, then pick one of 3 cards (Arc Lightning, Afterburn, Splinters, Second Wind, Overkill and more). Builds stack within a run.
-- **The Glacier:** a boss every fifth wave. Dash through it again and again to crack it apart.
+- **A real run:** three acts (Frostfields, Crystal Caverns, The White Throne). Shatter the Pale King on wave 15 to win, then keep burning in Endless.
+- **Five bosses:** the Glacier, the Broodmother, the Prism, the Frost Wyrm and the three-phase Pale King. Aim at a boss and your dash locks on, reaching farther and carrying you clean through.
+- **Relics and crossroads:** every boss drops a choice of 12 relics, and between acts you pick a road that changes the next act.
+- **Elites:** gold-ringed ice from Act II that takes two hits and always drops a power-up.
+- **Heat:** every win unlocks a harder Heat level that pays more sparks.
+- **Daily run:** the same seeded run for everyone each day, with its own modifier and best score.
+- **Share and backup:** share a score card after a run, and move your progress between devices with a save code.
 - **Power-ups:** Overdrive (unlimited dashes), Shockwave (explosive dashes), Shield.
 - **Grazes and streaks:** skim past ice shots for bonus points, and chain kills for Rampage, Inferno, Godlike...
 - **Progression:**
